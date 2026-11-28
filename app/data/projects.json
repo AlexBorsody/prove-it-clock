@@ -3644,6 +3644,55 @@
           "source_title": "Uniswap to Support V4 Hooks on Elysium",
           "source_url": "https://www.panews.io/articles/01a1b39f-fb16-7580-8c43-221f83c5e130",
           "status": "open"
+        },
+        {
+          "claim_text": "Uniswap Labs proposed in November 2026 fixing roughly $300,000 in protocol fees stranded on X Layer: the fees keep accumulating but cannot be released because the existing release contract uses an OP Stack cross-chain route that rejects ERC-20 transfers, so UNI cannot be returned to Ethereum for burning. The proposal would replace the release contract, switch the route to the Agglayer token bridge X Layer uses, and set a declining UNI release threshold starting at 80,000 UNI and halving every two days to a 2,000 UNI minimum; it was in a Snapshot vote scheduled November 15 to 20, 2026 and was not described as enacted.",
+          "claim_type": "economic",
+          "date_observed": "2026-11-28",
+          "evidence_url": "https://www.tradingview.com/news/binance_news:458c68273094b:0-uniswap-proposes-agglayer-route-to-release-about-300-000-in-stranded-x-layer-fees/",
+          "source_title": "Uniswap Proposes Agglayer Route to Release About $300,000 in Stranded X Layer Fees",
+          "source_url": "https://www.tradingview.com/news/binance_news:458c68273094b:0-uniswap-proposes-agglayer-route-to-release-about-300-000-in-stranded-x-layer-fees/",
+          "status": "open"
+        }
+,
+        {
+          "claim_text": "Uniswap went live on Elysium in its Web App and API on November 18, 2026, with Wallet support described as coming soon: Elysium is a layer-2 built to scale Hyperliquid with 100-millisecond block times, settlement on HyperEVM and HYPE as its gas token, and the Uniswap Protocol had already processed more than $300 million in trading volume on the chain since its launch, with v4 hooks available for teams to build custom markets and native access to HyperCore still to come.",
+          "claim_type": "milestone",
+          "date_observed": "2026-11-28",
+          "evidence_url": "https://blog.uniswap.org/elysium-is-live-on-uniswap-apps",
+          "source_title": "Elysium is Live on Uniswap Apps",
+          "source_url": "https://blog.uniswap.org/elysium-is-live-on-uniswap-apps",
+          "status": "open"
+        }
+,
+        {
+          "claim_text": "In a November 10, 2026 post Uniswap Labs set out how teams could build Tokenized Securities Venues on Uniswap v4 under an SEC order dated September 17, 2026 granting a five-year Innovation Exemption for venues trading tokenized NMS stock through permissioned liquidity pools without registering as exchanges or alternative trading systems, provided conditions such as public fee disclosure, access controls, symbol and volume caps and trading halts are met; Uniswap's Permissioned Pools hook is offered as the foundation for enforcing those rules onchain, more than $20 billion in stock tokens had already traded on the protocol, and Labs states it does not operate any such venue.",
+          "claim_type": "technical",
+          "date_observed": "2026-11-28",
+          "evidence_url": "https://blog.uniswap.org/building-a-tokenized-securities-venue-on-uniswap",
+          "source_title": "Building a Tokenized Securities Venue on Uniswap",
+          "source_url": "https://blog.uniswap.org/building-a-tokenized-securities-venue-on-uniswap",
+          "status": "open"
+        }
+,
+        {
+          "claim_text": "SMBC Nikko, one of Japan's largest securities firms, and Nethermind are building a DeFi Gateway on Uniswap v4, an onchain trading venue for Japanese investors combining custom liquidity pools designed around Japan's regulatory requirements, with hooks running AML/CFT checks and investor protections, plus a new liquidity provisioning protocol to seed them and AI-powered vaults and onboarding interfaces; liquidity is to cover stablecoins, real-world assets and other digital assets, Uniswap Labs, Base and Nyx Foundation are supporting development, and completion is targeted for mid-2027.",
+          "claim_type": "milestone",
+          "date_observed": "2026-11-28",
+          "evidence_url": "https://blog.uniswap.org/smbc-nikko-and-nethermind-are-building-a-defi-gateway-for-japan-on-uniswap-v4",
+          "source_title": "SMBC Nikko and Nethermind Are Building a DeFi Gateway for Japan on Uniswap v4",
+          "source_url": "https://blog.uniswap.org/smbc-nikko-and-nethermind-are-building-a-defi-gateway-for-japan-on-uniswap-v4",
+          "status": "open"
+        }
+,
+        {
+          "claim_text": "Uniswap launched on Arc, Circle's layer-1 for stablecoin finance, on September 16, 2026 as a preferred DEX from day one, with v2, v3, v4 and UniswapX live and full support across the protocol, Web App, Wallet and API; Arc fees are paid in stablecoins starting with USDC and blocks finalize in under a second, Circle's cirBTC was available on Uniswap on Arc at launch for swapping and liquidity provision, and Uniswap Skills were offered to teach coding agents how to integrate Uniswap on Arc.",
+          "claim_type": "milestone",
+          "date_observed": "2026-11-28",
+          "evidence_url": "https://blog.uniswap.org/uniswap-is-live-on-arc",
+          "source_title": "Uniswap Is Live on Arc",
+          "source_url": "https://blog.uniswap.org/uniswap-is-live-on-arc",
+          "status": "open"
         }
       ],
       "provisional": true,
