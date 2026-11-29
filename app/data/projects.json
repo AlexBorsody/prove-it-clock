@@ -5003,6 +5003,51 @@
           "source_title": "Eigen Foundation Unlocks 36.82 Million EIGEN Tokens",
           "source_url": "https://wisevoter.com/world/2026/10/30/eigen-foundation-unlocks-eigen-tokens",
           "status": "open"
+        },
+        {
+          "claim_text": "EigenLayer launched Darkbloom, a decentralized compute network, on November 20, 2026, announced by Eigen Labs Chief Growth Officer JT Rose: device owners can put idle compute to work and earn income, developers can obtain low-cost private inference services for optimized open-source models through the network, the network had already taken on paid inference demand after processing over 1 trillion tokens in closed research testing, and as Darkbloom's core functions are protocolized and platform fees begin to be charged, those fees can be directed by the protocol to the EIGEN token.",
+          "claim_type": "milestone",
+          "date_observed": "2026-11-29",
+          "evidence_url": "https://www.panews.io/articles/01a1f6bc-f384-76f2-a7a7-ae27a0210cfb",
+          "source_title": "EigenLayer Launches Decentralized Compute Network Darkbloom and Multiplayer Automated Research Platform Yukon",
+          "source_url": "https://www.panews.io/articles/01a1f6bc-f384-76f2-a7a7-ae27a0210cfb",
+          "status": "open"
+        },
+        {
+          "claim_text": "EigenLayer also launched Yukon on November 20, 2026, a multiplayer automated research platform where users and AI agents explore specific problems in parallel, with validated improvements shared across the network.",
+          "claim_type": "milestone",
+          "date_observed": "2026-11-29",
+          "evidence_url": "https://phemex.com/news/article/eigenlayer-launches-decentralized-compute-network-darkbloom-and-research-platform-yukon-104278",
+          "source_title": "EigenLayer Launches Darkbloom & Yukon Platforms",
+          "source_url": "https://phemex.com/news/article/eigenlayer-launches-decentralized-compute-network-darkbloom-and-research-platform-yukon-104278",
+          "status": "open"
+        },
+        {
+          "claim_text": "Darkbloom is a private inference network that routes AI requests to idle Apple Silicon Macs: it opened as a research preview in April 2026 and reached public alpha in May 2026, paying providers from real inference demand instead of token subsidies; EigenCloud's site reported more than 1,000 Macs on the network and 247 billion tokens served with a median 33 percent saving against comparable OpenRouter providers as of October 23, 2026, figures stated to be vendor figures, with the coordinator that routes every request still operated by Eigen Labs itself.",
+          "claim_type": "technical",
+          "date_observed": "2026-11-29",
+          "evidence_url": "https://www.datawallet.com/crypto/eigenlayer-explained",
+          "source_title": "EigenLayer Explained: Restaking, AVSs, EIGEN & More",
+          "source_url": "https://www.datawallet.com/crypto/eigenlayer-explained",
+          "status": "open"
+        },
+        {
+          "claim_text": "Eigen Labs and Shielded Labs, a Zcash organization, launched HashSmash on October 5, 2026, an open competition on the Yukon platform testing how far AI agents can advance attacks on four widely used hash functions, SHA-256, SHA-3, BLAKE3 and Poseidon: anyone can participate by directing an AI agent using any tools or techniques, every proposed attack must show what it can defeat and how much computing power it requires, an AI verifier reviews submissions first and then a committee of expert cryptographers, all results are public, and the competition supports Shielded Labs' new Epoch project to future-proof Zcash against quantum computing, AI and other emerging threats.",
+          "claim_type": "milestone",
+          "date_observed": "2026-11-29",
+          "evidence_url": "https://coinpaper.com/36886/preparing-the-worlds-cryptography-for-the-ai-era-eigen-labs-and-zcash-organization-shielded-labs-launch-hashsmash",
+          "source_title": "Preparing the World's Cryptography for the AI Era, Eigen Labs and Zcash organization Shielded Labs, launch HashSmash",
+          "source_url": "https://coinpaper.com/36886/preparing-the-worlds-cryptography-for-the-ai-era-eigen-labs-and-zcash-organization-shielded-labs-launch-hashsmash",
+          "status": "open"
+        },
+        {
+          "claim_text": "EigenCloud's AgentKit was released in beta in March 2026 as a developer kit for launching agents that hold wallets, manage treasuries and buy compute, with x402 and ERC-8004 support described as planned rather than live at the time of that account.",
+          "claim_type": "technical",
+          "date_observed": "2026-11-29",
+          "evidence_url": "https://www.datawallet.com/crypto/eigenlayer-explained",
+          "source_title": "EigenLayer Explained: Restaking, AVSs, EIGEN & More",
+          "source_url": "https://www.datawallet.com/crypto/eigenlayer-explained",
+          "status": "open"
         }
       ],
       "provisional": true,
