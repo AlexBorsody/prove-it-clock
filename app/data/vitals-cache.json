@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-28T14:50:59.672Z",
+  "updatedAt": "2026-11-29T14:51:26.591Z",
   "vitals": {
     "aave": {
-      "stars": 1436,
+      "stars": 1435,
       "commits90d": 0,
       "partial": false
     },
@@ -13,7 +13,7 @@
     },
     "algo": {
       "stars": 1436,
-      "commits90d": 78,
+      "commits90d": 74,
       "partial": false
     },
     "api3": {
@@ -23,12 +23,12 @@
     },
     "ar": {
       "stars": 1083,
-      "commits90d": 213,
+      "commits90d": 197,
       "partial": false
     },
     "arb": {
       "stars": 102,
-      "commits90d": 49,
+      "commits90d": 19,
       "partial": false
     },
     "astar": {
@@ -47,18 +47,18 @@
       "partial": false
     },
     "avax": {
-      "stars": 2358,
-      "commits90d": 449,
+      "stars": 2359,
+      "commits90d": 414,
       "partial": false
     },
     "balancer": {
       "stars": 341,
-      "commits90d": 0,
-      "partial": false
+      "commits90d": null,
+      "partial": true
     },
     "bat": {
-      "stars": 24331,
-      "commits90d": 325,
+      "stars": 24340,
+      "commits90d": 298,
       "partial": false
     },
     "bch": {
@@ -68,7 +68,7 @@
     },
     "beam": {
       "stars": 716,
-      "commits90d": 70,
+      "commits90d": 62,
       "partial": false
     },
     "beefy": {
@@ -78,7 +78,7 @@
     },
     "bnb": {
       "stars": 3320,
-      "commits90d": 33,
+      "commits90d": 28,
       "partial": false
     },
     "bsv": {
@@ -87,8 +87,8 @@
       "partial": false
     },
     "btc": {
-      "stars": 90778,
-      "commits90d": 977,
+      "stars": 90782,
+      "commits90d": 890,
       "partial": false
     },
     "btt": {
@@ -107,7 +107,7 @@
       "partial": false
     },
     "cro": {
-      "stars": 526,
+      "stars": 527,
       "commits90d": 3,
       "partial": false
     },
@@ -133,7 +133,7 @@
     },
     "dcr": {
       "stars": 777,
-      "commits90d": 77,
+      "commits90d": 73,
       "partial": false
     },
     "dia": {
@@ -142,13 +142,13 @@
       "partial": false
     },
     "doge": {
-      "stars": 15206,
+      "stars": 15204,
       "commits90d": 25,
       "partial": false
     },
     "egld": {
       "stars": 953,
-      "commits90d": 186,
+      "commits90d": 153,
       "partial": false
     },
     "enjin": {
@@ -162,8 +162,8 @@
       "partial": false
     },
     "eth": {
-      "stars": 51486,
-      "commits90d": 269,
+      "stars": 51489,
+      "commits90d": 252,
       "partial": false
     },
     "fet": {
@@ -173,7 +173,7 @@
     },
     "fil": {
       "stars": 2997,
-      "commits90d": 265,
+      "commits90d": 253,
       "partial": false
     },
     "frax": {
@@ -188,12 +188,12 @@
     },
     "gala": {
       "stars": 138,
-      "commits90d": 118,
+      "commits90d": 111,
       "partial": false
     },
     "gno": {
-      "stars": 2195,
-      "commits90d": 4,
+      "stars": 2194,
+      "commits90d": 2,
       "partial": false
     },
     "goldfinch": {
@@ -217,7 +217,7 @@
       "partial": false
     },
     "hype": {
-      "stars": 516,
+      "stars": 517,
       "commits90d": 0,
       "partial": false
     },
@@ -258,17 +258,17 @@
     },
     "kava": {
       "stars": 463,
-      "commits90d": 5,
+      "commits90d": 7,
       "partial": false
     },
     "ldo": {
-      "stars": 503,
+      "stars": 502,
       "commits90d": 43,
       "partial": false
     },
     "link": {
-      "stars": 8251,
-      "commits90d": 560,
+      "stars": 8249,
+      "commits90d": 509,
       "partial": false
     },
     "liquity": {
@@ -282,7 +282,7 @@
       "partial": false
     },
     "ltc": {
-      "stars": 4621,
+      "stars": 4623,
       "commits90d": 0,
       "partial": false
     },
@@ -293,7 +293,7 @@
     },
     "mana": {
       "stars": 1196,
-      "commits90d": 36,
+      "commits90d": 33,
       "partial": false
     },
     "mars": {
@@ -302,23 +302,23 @@
       "partial": false
     },
     "mina": {
-      "stars": 2130,
-      "commits90d": 2743,
+      "stars": 2128,
+      "commits90d": 2650,
       "partial": false
     },
     "moonbeam": {
-      "stars": 933,
+      "stars": 932,
       "commits90d": 1,
       "partial": false
     },
     "near": {
-      "stars": 2625,
-      "commits90d": 567,
+      "stars": 2624,
+      "commits90d": 502,
       "partial": false
     },
     "neo": {
-      "stars": 3539,
-      "commits90d": 89,
+      "stars": 3538,
+      "commits90d": 88,
       "partial": false
     },
     "nexo": {
@@ -332,7 +332,7 @@
       "partial": false
     },
     "ocean": {
-      "stars": 221,
+      "stars": 220,
       "commits90d": 0,
       "partial": false
     },
@@ -343,22 +343,22 @@
     },
     "op": {
       "stars": 6498,
-      "commits90d": 1222,
+      "commits90d": 1166,
       "partial": false
     },
     "osmosis": {
-      "stars": 959,
+      "stars": 958,
       "commits90d": 56,
       "partial": false
     },
     "pendle": {
-      "stars": 226,
+      "stars": 225,
       "commits90d": 1,
       "partial": false
     },
     "prl": {
-      "stars": 494,
-      "commits90d": 45,
+      "stars": 493,
+      "commits90d": 42,
       "partial": false
     },
     "rune": {
@@ -377,18 +377,18 @@
       "partial": false
     },
     "sol": {
-      "stars": 2006,
+      "stars": 2008,
       "commits90d": 0,
       "partial": false
     },
     "steth": {
-      "stars": 503,
+      "stars": 502,
       "commits90d": 43,
       "partial": false
     },
     "storj": {
       "stars": 3287,
-      "commits90d": 179,
+      "commits90d": 166,
       "partial": false
     },
     "stride": {
@@ -402,13 +402,13 @@
       "partial": false
     },
     "sui": {
-      "stars": 7780,
-      "commits90d": 869,
+      "stars": 7781,
+      "commits90d": 810,
       "partial": false
     },
     "sushiswap": {
-      "stars": 1944,
-      "commits90d": 84,
+      "stars": 1942,
+      "commits90d": 68,
       "partial": false
     },
     "tao": {
@@ -423,31 +423,31 @@
     },
     "theta": {
       "stars": 363,
-      "commits90d": 1,
+      "commits90d": 0,
       "partial": false
     },
     "ton": {
       "stars": 4248,
-      "commits90d": 160,
+      "commits90d": 148,
       "partial": false
     },
     "trac": {
       "stars": 133,
-      "commits90d": 8998,
+      "commits90d": 8627,
       "partial": false
     },
     "trx": {
-      "stars": 4183,
-      "commits90d": 10,
+      "stars": 4182,
+      "commits90d": 7,
       "partial": false
     },
     "twt": {
-      "stars": 3599,
-      "commits90d": 23,
+      "stars": 3600,
+      "commits90d": 21,
       "partial": false
     },
     "uni": {
-      "stars": 5074,
+      "stars": 5075,
       "commits90d": 2,
       "partial": false
     },
@@ -463,7 +463,7 @@
     },
     "vet": {
       "stars": 814,
-      "commits90d": 49,
+      "commits90d": 33,
       "partial": false
     },
     "waves": {
@@ -478,7 +478,7 @@
     },
     "wormhole": {
       "stars": 1903,
-      "commits90d": 51,
+      "commits90d": 47,
       "partial": false
     },
     "xdc": {
@@ -488,26 +488,26 @@
     },
     "xlm": {
       "stars": 3318,
-      "commits90d": 122,
+      "commits90d": 93,
       "partial": false
     },
     "xmr": {
-      "stars": 11021,
-      "commits90d": 487,
+      "stars": 11025,
+      "commits90d": 453,
       "partial": false
     },
     "xrp": {
-      "stars": 5249,
-      "commits90d": 362,
+      "stars": 5251,
+      "commits90d": 322,
       "partial": false
     },
     "xtz": {
       "stars": 115,
-      "commits90d": 836,
+      "commits90d": 753,
       "partial": false
     },
     "zec": {
-      "stars": 5503,
+      "stars": 5502,
       "commits90d": 0,
       "partial": false
     },
