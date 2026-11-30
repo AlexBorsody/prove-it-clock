@@ -3938,8 +3938,53 @@
         "source_title": "Canton Network Coin: Do Validator Rewards Pay Back?",
         "source_url": "https://www.catalyx.solutions/blog-posts/canton-network-coin-validator-rewards",
         "status": "open"
-    }
-  ],
+    },
+        {
+          "claim_text": "IBM and Deloitte reportedly applied on November 29, 2026 to become Canton Super Validators, among ten applicants in total: Super Validators operate Global Synchronizer infrastructure and take part in governance, and existing Super Validators must vote on the applications, with no approval decision announced as of that report.",
+          "claim_type": "milestone",
+          "date_observed": "2026-11-30",
+          "evidence_url": "https://coinmarketcap.com/cmc-ai/canton-network/latest-updates/",
+          "source_title": "Latest Canton News - (CC) Future Outlook, Trends & Market Insights",
+          "source_url": "https://coinmarketcap.com/cmc-ai/canton-network/latest-updates/",
+          "status": "open"
+        },
+        {
+          "claim_text": "Canton reported on November 27, 2026 that it hosts about 405 billion dollars in real world assets, with more than 400 billion dollars of that attributed to repo activity: the report notes public trackers such as DefiLlama do not capture much of this activity, so the figure is a network claim that is difficult to verify independently from public data.",
+          "claim_type": "milestone",
+          "date_observed": "2026-11-30",
+          "evidence_url": "https://coinmarketcap.com/cmc-ai/canton-network/latest-updates/",
+          "source_title": "Latest Canton News - (CC) Future Outlook, Trends & Market Insights",
+          "source_url": "https://coinmarketcap.com/cmc-ai/canton-network/latest-updates/",
+          "status": "open"
+        },
+        {
+          "claim_text": "Broadridge announced on November 6, 2026 that its Distributed Ledger Repo platform processed 7.6 trillion dollars of repurchase agreements in October 2026, an average of about 345 billion dollars a day, and its annual report links that platform to the Canton Network: Broadridge and Tradeweb each also booked about 1.4 million dollars in the September quarter for Canton related services, paid in newly minted CC for running network infrastructure rather than in fees from repo clients.",
+          "claim_type": "milestone",
+          "date_observed": "2026-11-30",
+          "evidence_url": "https://medium.com/@thetorvian/live-rails-unmeasured-demand-what-cantons-institutional-activity-tells-us-about-canton-coin-ac47b0d879b6",
+          "source_title": "Live Rails, Unmeasured Demand: What Canton's Institutional Activity Tells Us About Canton Coin",
+          "source_url": "https://medium.com/@thetorvian/live-rails-unmeasured-demand-what-cantons-institutional-activity-tells-us-about-canton-coin-ac47b0d879b6",
+          "status": "open"
+        },
+        {
+          "claim_text": "Two Super Validator ballots were set to close on November 30, 2026: one on a Splice network upgrade scheduled to take effect December 1, 2026, requiring nine yes votes from the 13 Super Validator node operators, and a separate ballot to mint 1,963,044.3668 CC for Canton Strategic Holdings for a webinar and report delivered under its CIP-0102 agreement, with minting scheduled for December 3, 2026 if that ballot passes.",
+          "claim_type": "milestone",
+          "date_observed": "2026-11-30",
+          "evidence_url": "https://coinstats.app/ai/a/latest-news-for-canton-network",
+          "source_title": "Canton News Today (30 Nov): Why CC Is Down",
+          "source_url": "https://coinstats.app/ai/a/latest-news-for-canton-network",
+          "status": "open"
+        },
+        {
+          "claim_text": "On November 25, 2026 Digital Asset released Canton 3.7.5, a maintenance update adding secure ACS replication through get_remote_acs, configurable sequencer request timeouts, and security and traffic recovery fixes, and LayerZero opened a bridge moving CC to BNB Smart Chain with bridged tokens backed 1 to 1 by native CC.",
+          "claim_type": "technical",
+          "date_observed": "2026-11-30",
+          "evidence_url": "https://coinstats.app/ai/a/latest-news-for-canton-network",
+          "source_title": "Canton News Today (30 Nov): Why CC Is Down",
+          "source_url": "https://coinstats.app/ai/a/latest-news-for-canton-network",
+          "status": "open"
+        }
+      ],
       "provisional": true,
       "provisional_reason": "Intake stub 2026-09-28: research dossier pending; listed for coverage, not scored."
     },
