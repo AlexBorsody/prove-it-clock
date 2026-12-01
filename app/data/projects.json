@@ -4516,6 +4516,51 @@
           "source_title": "Telegram Adds 700,000 Self-Custody Wallets in 48 Hours, Durov Says",
           "source_url": "https://coinscreamer.com/durov-telegram-700000-self-custody-wallets-gram-price/",
           "status": "open"
+        },
+        {
+          "claim_text": "On November 26, 2026 Telegram moved peer to peer trading of its collectible gifts onto TON with smart contract settlement, sellers receiving Gram in their wallets on completion, and cut its marketplace transaction fee from 10 percent to 2 percent: sales tracking cited in the report put about 1.91 million gifts sold across eight marketplaces for 40.8 million Gram, about 44.8 million dollars, before the change.",
+          "claim_type": "economic",
+          "date_observed": "2026-12-01",
+          "evidence_url": "https://www.cointrust.com/market-news/telegram-moves-gift-trading-onchain-and-cuts-fees-to-2",
+          "source_title": "Telegram Moves Gift Trading Onchain and Cuts Fees to 2%",
+          "source_url": "https://www.cointrust.com/market-news/telegram-moves-gift-trading-onchain-and-cuts-fees-to-2",
+          "status": "open"
+        },
+        {
+          "claim_text": "Telegram wallet creation figures updated past the November 9 report: on November 11, 2026 Durov reported more than 1 million self custodial Gram wallets activated in 48 hours, with a dashboard showing 1,008,151, and by November 23 TON had logged 3.15 million new wallet registrations for November, about 143,000 a day and the highest monthly count since October 2024, while an independent estimate put daily active wallets at about 282,000 on November 6.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-01",
+          "evidence_url": "https://pinews.bsc.news/en/post/ton-network-messaging-apps",
+          "source_title": "What Does TON Network Mean for the Future of Messaging Apps?",
+          "source_url": "https://pinews.bsc.news/en/post/ton-network-messaging-apps",
+          "status": "open"
+        },
+        {
+          "claim_text": "A bidder offered 1,060,000 Gram, shown by Fragment as roughly 1 million dollars, for Pavel Durov's @liar username in an auction scheduled to close December 2, 2026: on November 26, 2026 ZachXBT alleged the bidder had brokered username deals involving stolen funds, an unverified allegation with the funds source unclear and no sale confirmed, leaving Fragment's screening and the bid's legitimacy unresolved.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-01",
+          "evidence_url": "https://coinmarketcap.com/cmc-ai/gram/latest-updates/",
+          "source_title": "Latest Gram (prev. Toncoin) News - (GRAM) Future Outlook, Trends & Market Insights",
+          "source_url": "https://coinmarketcap.com/cmc-ai/gram/latest-updates/",
+          "status": "open"
+        },
+        {
+          "claim_text": "Telegram Gram Wallet terms reported November 24, 2026 identify Panama based RAZOR UNIVERSAL CORP. as the wallet operator and state Telegram does not hold users' keys or assets, while also saying profile visitors may see an associated wallet address and its total balance, raising a balance visibility question for a wallet presented as self custodial.",
+          "claim_type": "technical",
+          "date_observed": "2026-12-01",
+          "evidence_url": "https://coinmarketcap.com/cmc-ai/gram/latest-updates/",
+          "source_title": "Latest Gram (prev. Toncoin) News - (GRAM) Future Outlook, Trends & Market Insights",
+          "source_url": "https://coinmarketcap.com/cmc-ai/gram/latest-updates/",
+          "status": "open"
+        },
+        {
+          "claim_text": "Gram supply unlock schedule as reported in November 2026: the Believers Fund, coins locked by early holders in 2023, releases about 36.6 million Gram a month until October 2028, and the roughly 1.08 billion frozen coins, about 38 percent of circulating supply and about 1.1 billion dollars at the report's price, can move again from February 21, 2027, with some keys possibly lost.",
+          "claim_type": "economic",
+          "date_observed": "2026-12-01",
+          "evidence_url": "https://www.cryptensive.com/projects/reviews/toncoin/",
+          "source_title": "Toncoin (TON) Review 2026",
+          "source_url": "https://www.cryptensive.com/projects/reviews/toncoin/",
+          "status": "open"
         }],
       "provisional": true,
       "provisional_reason": "Intake stub 2026-09-28: research dossier pending; listed for coverage, not scored."
