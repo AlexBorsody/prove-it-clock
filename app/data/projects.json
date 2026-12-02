@@ -5748,6 +5748,51 @@
           "source_title": "Synthetix Governance Moves 428,000 SNX Stolen in Mercado Bitcoin Hack to Protocol DAO Address",
           "source_url": "https://www.panews.io/articles/01a19ee1-630a-7255-9176-02208ee37a2d",
           "status": "open"
+        },
+        {
+          "claim_text": "In its Q2 2026 roadmap update Synthetix said the risk and accounting layer under multi-collateral trading is live in production, handling pricing, valuations, withdrawable balances, liquidations and SLP takeovers for non-USDT collateral, with final asset configuration and front-end deposit flows still being finished before a phased rollout starting with ETH, then cbBTC, then a broader basket, with no migration or new account needed.",
+          "claim_type": "technical",
+          "date_observed": "2026-12-02",
+          "evidence_url": "https://blog.synthetix.io/2026-roadmap-update-q2/",
+          "source_title": "Out from the Shadows - Synthetix Q2 Roadmap Update",
+          "source_url": "https://blog.synthetix.io/2026-roadmap-update-q2/",
+          "status": "open"
+        },
+        {
+          "claim_text": "The same Q2 update said the Synthetix Liquidity Provider vault was still running privately at about 20 percent APY while its strategy is refined, had handled about 2.43 million dollars of liquidations as the active market maker and liquidator, and was on track for a public launch in Q2 2026 with deposits open to anyone plus an incentive program, targeting at least 15 million dollars of sUSD in the vault by the end of Q3 2026.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-02",
+          "evidence_url": "https://blog.synthetix.io/2026-roadmap-update-q2/",
+          "source_title": "Out from the Shadows - Synthetix Q2 Roadmap Update",
+          "source_url": "https://blog.synthetix.io/2026-roadmap-update-q2/",
+          "status": "open"
+        },
+        {
+          "claim_text": "Synthetix said it began 2026 with 3 live markets and ended April 2026 with 10 crypto perpetual markets (BTC, ETH, SOL, ZEC, XRP, DOGE, XMR, PEPE, FARTCOIN and PUMP), that pricing, session handling and configuration for its first commodity market, WTI crude oil, was in flight with launch described as imminent, and that forex was the next leg scheduled for June 2026.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-02",
+          "evidence_url": "https://blog.synthetix.io/2026-roadmap-update-q2/",
+          "source_title": "Out from the Shadows - Synthetix Q2 Roadmap Update",
+          "source_url": "https://blog.synthetix.io/2026-roadmap-update-q2/",
+          "status": "open"
+        },
+        {
+          "claim_text": "On October 30, 2026 the Synthetix protocolDAO transferred 8,405,741.58 SNX, valued at about 1.54 million dollars at the time, from a wallet linked to the Binance breach into its Safe using privileged token permissions; Binance was notified and Synthetix said it would return the tokens if requested, a separate and larger recovery than the 428,000 SNX Mercado Bitcoin move recorded on November 11, 2026.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-02",
+          "evidence_url": "https://coinmarketcap.com/cmc-ai/synthetix/latest-updates/",
+          "source_title": "Latest Synthetix News - (SNX) Future Outlook, Trends & Market Insights",
+          "source_url": "https://coinmarketcap.com/cmc-ai/synthetix/latest-updates/",
+          "status": "open"
+        },
+        {
+          "claim_text": "An October 31, 2026 comparative buyback report classified the Synthetix buyback as announced but not executed: it found zero dollars of buyback funds in September and October 2026, protocol income of about 10,800 dollars in September, and noted the roadmap commitment of Perps revenue to SNX and sUSD buybacks with SIP-345 marked implemented but still not realized.",
+          "claim_type": "economic",
+          "date_observed": "2026-12-02",
+          "evidence_url": "https://altfins.com/wp-content/uploads/2026/11/altFINS_Research_Token_Buybacks_31.10.2026.pdf",
+          "source_title": "Crypto Token Buybacks - October 2026",
+          "source_url": "https://altfins.com/wp-content/uploads/2026/11/altFINS_Research_Token_Buybacks_31.10.2026.pdf",
+          "status": "open"
         }
       ],
       "provisional": true,
