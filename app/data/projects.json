@@ -5382,6 +5382,51 @@
           "source_title": "Compound Votes on Giving Governance Power to Cancel Treasury Operations",
           "source_url": "https://cryptonews.net/news/altcoins/33543178/",
           "status": "open"
+        },
+        {
+          "claim_text": "Compound's governance working group put a new Snapshot voting framework into effect on November 22, 2026 limiting offchain voting to a roster of 24 approved addresses, even though its own sentiment poll closed November 21 with about 1.93 million COMP against and about 1.19 million in favor; nearly all of the no vote came from one address linked by the group to a large concentrated block, roster membership requires an identifiable owner and at least five Compound votes in the past 12 months, a Snapshot proposal needs at least 400,000 COMP in favor, and onchain Governor voting stays open to every holder.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-03",
+          "evidence_url": "https://onchainbeat.com/news/2026/11/compound-narrows-snapshot-voting-to-24-addresses-after-loss/",
+          "source_title": "Compound narrows Snapshot voting to 24 addresses after loss",
+          "source_url": "https://onchainbeat.com/news/2026/11/compound-narrows-snapshot-voting-to-24-addresses-after-loss/",
+          "status": "open"
+        },
+        {
+          "claim_text": "Gauntlet proposed a one year renewal of its Compound risk manager contract running September 30, 2026 to September 29, 2027 at a fixed 450,000 dollars a year paid quarterly in USDC, an 80 percent cut from its prior 2.3 million dollar annual fee, with scope narrowed to risk and parameter management only and treasury support moving to a separate body; the Compound Foundation backed the renewal, at least one delegate argued for a competitive process first, and the first Snapshot vote under the new roster framework, for this Gauntlet renewal, passed on November 26, 2026 with all 14 roster votes and about 727,449 COMP in favor.",
+          "claim_type": "economic",
+          "date_observed": "2026-12-03",
+          "evidence_url": "https://cryip.co/compound-governance-debates-cutting-its-risk-managers-annual-fee-by-80/",
+          "source_title": "Compound Governance Debates Cutting Its Risk Manager's Annual Fee by 80%",
+          "source_url": "https://cryip.co/compound-governance-debates-cutting-its-risk-managers-annual-fee-by-80/",
+          "status": "open"
+        },
+        {
+          "claim_text": "A Compound governance proposal posted November 23, 2026 advanced a second research and development Comet deployment as an institutional USDG lending market: a controlled, limited scale pilot to test actual institutional demand for the regulated framework stablecoin before any broader rollout, with deployment details and a December target discussed on the forum, distinct from the first institutional USDC market recorded earlier.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-03",
+          "evidence_url": "https://cryip.co/compound-dao-advances-a-pilot-market-for-institutional-usdg-lending/",
+          "source_title": "Compound DAO Advances a Pilot Market for Institutional USDG Lending",
+          "source_url": "https://cryip.co/compound-dao-advances-a-pilot-market-for-institutional-usdg-lending/",
+          "status": "open"
+        },
+        {
+          "claim_text": "On November 29, 2026 the Compound Governance Working Group and Compound Foundation proposed Season 1 of the Delegate Compensation Program: a 12 month renewal from November 1, 2026 expanding paid seats from 8 to 10, with a monthly pool ceiling of 40,000 USDC and a 480,000 dollar annual budget, up to 4,000 dollars a month per delegate tied to a 95 percent voting participation threshold plus published rationales and forum activity; the preceding six month pilot under Proposal 581 disbursed 167,179 dollars across 48 delegate months, and the Season 1 vote was active with a December 3, 2026 close.",
+          "claim_type": "economic",
+          "date_observed": "2026-12-03",
+          "evidence_url": "https://betabriefing.ai/channels/the-web3-ops-desk/briefings/2026-11-30/",
+          "source_title": "Compound DAO Proposes $480,000 Annual Delegate Compensation Program Renewal",
+          "source_url": "https://betabriefing.ai/channels/the-web3-ops-desk/briefings/2026-11-30/",
+          "status": "open"
+        },
+        {
+          "claim_text": "A Gauntlet proposal posted November 4, 2026 would wind down Compound's USDC Comet market on Scroll after Scroll announced it is leaving its public layer 2 model: cut borrow collateral factors for WETH and wstETH to zero and liquidation collateral factors to 0.5 percent, making roughly 1,959 remaining accounts holding about 13,901 dollars of USDC debt against about 66,452 dollars of collateral eligible for absorption, with borrowers urged to repay and suppliers who never borrowed not subject to liquidation.",
+          "claim_type": "technical",
+          "date_observed": "2026-12-03",
+          "evidence_url": "https://cryip.co/compound-moves-to-wind-down-its-scroll-market-as-the-network-itself-shuts-down/",
+          "source_title": "Compound Moves to Wind Down Its Scroll Market as the Network Itself Shuts Down",
+          "source_url": "https://cryip.co/compound-moves-to-wind-down-its-scroll-market-as-the-network-itself-shuts-down/",
+          "status": "open"
         }
       ],
       "provisional": true,
