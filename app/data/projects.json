@@ -4682,6 +4682,51 @@
           "source_title": "Maple Memo October 2026: Q3 Results and the Future of Banks",
           "source_url": "https://maple.finance/insights/maple-memo-october-2026",
           "status": "open"
+        },
+        {
+          "claim_text": "Maple's December 2, 2026 product update says capital from each syrupUSD product now moves into its strategies through the Maple Allocation Engine, which caps each strategy under Risk Committee limits. The engine powers Liquidity Profiles showing how much of each product's capital is available to meet withdrawals and over what time window, from instant to 30-plus days, alongside the withdrawal queue and 12 months of withdrawal history, in the Syrup app and via the API for partners' own risk monitoring.",
+          "claim_type": "technical",
+          "date_observed": "2026-12-04",
+          "evidence_url": "https://maple.finance/insights/new-in-product-at-maple-q3-q4-2026",
+          "source_title": "New in Product at Maple: Q3 and Q4 2026",
+          "source_url": "https://maple.finance/insights/new-in-product-at-maple-q3-q4-2026",
+          "status": "open"
+        },
+        {
+          "claim_text": "Maple now gives each syrupUSD product its own Transparency page with assets under management, allocations, annual percentage yield against its benchmark, collateral verification, and a loan breakdown showing each loan's type and days to its next call date or maturity, replacing the Details page in the Maple Earn app. Third-party collateral verification by The Network Firm is now split by product, checking syrupUSDC, syrupUSDT and syrupUSDG separately on independent timestamps instead of as one combined number.",
+          "claim_type": "technical",
+          "date_observed": "2026-12-04",
+          "evidence_url": "https://maple.finance/insights/new-in-product-at-maple-q3-q4-2026",
+          "source_title": "New in Product at Maple: Q3 and Q4 2026",
+          "source_url": "https://maple.finance/insights/new-in-product-at-maple-q3-q4-2026",
+          "status": "open"
+        },
+        {
+          "claim_text": "syrupUSDG, the first new Syrup asset in two years, launched July 1, 2026 and is live on Robinhood Chain and Ethereum: holders deposit Paxos-issued USDG and receive syrupUSDG earning yield from overcollateralized loans Maple underwrites to institutional borrowers, with Morpho providing vault infrastructure on Robinhood Chain and Steakhouse Financial as independent risk curator. By November 2026 the Steakhouse USDG vault on Robinhood Chain had reached 500 million dollars in deposits from over 80,000 users, according to Morpho figures cited in the launch report.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-04",
+          "evidence_url": "https://tradetecheye.com/news/how-maple-brought-institutional-credit-to-robinhood-chain-d13ad55d",
+          "source_title": "Robinhood Chain and Maple Launch syrupUSDG to Bring Institutional Yield to Fintech Users",
+          "source_url": "https://tradetecheye.com/news/how-maple-brought-institutional-credit-to-robinhood-chain-d13ad55d",
+          "status": "open"
+        },
+        {
+          "claim_text": "In a November 17, 2026 Cointelegraph interview, CEO Sidney Powell targeted 10 billion to 15 billion dollars in assets under management and a loan book of about 4.5 billion to 5 billion dollars by the end of 2027. Maple reported 4.7 billion dollars in assets under management at the end of Q3 2026, though its dashboard showed about 3.9 billion dollars at the time of the interview, with outstanding loans of 1.7 billion dollars, up 12 percent year over year but down 9 percent from the previous quarter, and quarterly revenue flat at 4.4 million dollars.",
+          "claim_type": "economic",
+          "date_observed": "2026-12-04",
+          "evidence_url": "https://www.tradingview.com/news/cointelegraph:1952ad703094b:0-maple-finance-ceo-targets-up-to-15b-in-assets-by-the-end-of-2027/",
+          "source_title": "Maple Finance CEO targets up to $15B in assets by the end of 2027",
+          "source_url": "https://www.tradingview.com/news/cointelegraph:1952ad703094b:0-maple-finance-ceo-targets-up-to-15b-in-assets-by-the-end-of-2027/",
+          "status": "open"
+        },
+        {
+          "claim_text": "Powell said Maple expects tokenized stocks to grow fivefold to tenfold in 2027 and plans to offer loans backed by tokenized shares rather than relying mainly on crypto collateral. Maple is also discussing bank warehouse credit facilities to fund its Bitcoin-backed lending, possible deals bringing TradFi-originated loans onchain, and stablecoin yield products with several large fintech and digital bank firms, with announcements possible in the first quarter of 2027; no partner or deal was confirmed in the interview.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-04",
+          "evidence_url": "https://www.tradingview.com/news/cointelegraph:1952ad703094b:0-maple-finance-ceo-targets-up-to-15b-in-assets-by-the-end-of-2027/",
+          "source_title": "Maple Finance CEO targets up to $15B in assets by the end of 2027",
+          "source_url": "https://www.tradingview.com/news/cointelegraph:1952ad703094b:0-maple-finance-ceo-targets-up-to-15b-in-assets-by-the-end-of-2027/",
+          "status": "open"
         }
       ],
       "provisional": true,
