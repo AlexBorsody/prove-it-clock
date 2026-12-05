@@ -5594,6 +5594,51 @@
           "source_title": "BTQ Technologies to Bring Post-Quantum Security to LINE NEXT's Unifi Wallet Under Commercial Agreement with Kaia DLT Foundation",
           "source_url": "https://quantumwire.com/article/17908513397652.html",
           "status": "open"
+        },
+        {
+          "claim_text": "Kaia core developer Ian Song disclosed a code modification plan on December 2, 2026 setting the permissionless mainnet hard fork at block 237,081,600, expected January 7, 2027 at 10:51 AM Korea time, after which validators can join without Governance Council membership. The fork block is to be disclosed in Kaia software version 3.0.1, some code has passed internal testing, and at least two reviewer approvals are still required, so the schedule may change if review is not completed.",
+          "claim_type": "technical",
+          "date_observed": "2026-12-05",
+          "evidence_url": "https://www.wx168.ru/news/detail/kaia-to-open-blockchain-operating-authority-on-january-7-2027-ve4ok8rxhoyz5nh9iuxfc1lh",
+          "source_title": "Kaia to Open Blockchain Operating Authority on January 7, 2027",
+          "source_url": "https://www.wx168.ru/news/detail/kaia-to-open-blockchain-operating-authority-on-january-7-2027-ve4ok8rxhoyz5nh9iuxfc1lh",
+          "status": "open"
+        },
+        {
+          "claim_text": "Kaia DLT Foundation and Mynawallet Inc. signed a memorandum of understanding on November 20, 2026 to study stablecoin use in Japan's public sector: Mynawallet provides the resident wallet and identity verification through the My Number Card public key infrastructure, Kaia provides blockchain infrastructure and Korean local currency pilot experience, and the pair will evaluate municipal benefit payouts and local currency issuance and spending, checking legal compliance, identity verification, anti money laundering and consent rules. Specific target municipalities and integrated services are to be announced once decided.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-05",
+          "evidence_url": "https://itbusinesstoday.com/fintech/blockchain/kaia-and-mynawallet-stablecoin-mou-targets-japanese-municipal-payouts/",
+          "source_title": "Kaia and Mynawallet Stablecoin MOU Targets Japan Towns",
+          "source_url": "https://itbusinesstoday.com/fintech/blockchain/kaia-and-mynawallet-stablecoin-mou-targets-japanese-municipal-payouts/",
+          "status": "open"
+        },
+        {
+          "claim_text": "On November 25, 2026 the Kaia DLT Foundation signed a memorandum of understanding with Hecto Innovation, joined by affiliates Hecto Financial and Hecto Wallet One, to build blockchain wallet infrastructure and stablecoin based payment and settlement services for corporate use on Kaia. The partners will first integrate the Kaia network into Hecto Wallet One, then broaden it into wallet solutions for financial institutions and companies, and jointly explore payment and settlement models using Hecto Financial's payment gateway and settlement infrastructure, with commercial services prepared in line with regulation and subject to regulatory approval.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-05",
+          "evidence_url": "https://en.bloomingbit.io/feed/news/125189",
+          "source_title": "Kaia, Hecto Innovation Partner on Wallet Infrastructure, Stablecoin Payments to Target Corporate Settlement Market",
+          "source_url": "https://en.bloomingbit.io/feed/news/125189",
+          "status": "open"
+        },
+        {
+          "claim_text": "BTQ Technologies, the Nasdaq listed quantum security company building the Quantum Secure Stablecoin Network with Kaia, has deposited several million dollars of USDT corporate funds into SuperEarn, the Kaia based stablecoin yield aggregator, in a move Kaia announced on November 11, 2026. SuperEarn allocates deposits across DeFi lending and real world asset backed products including Yield8, managed by Kaia Investment Partners, which tokenizes returns from areas such as Southeast Asian ship financing and private credit; the platform advertises annual returns of up to 10.39 percent, which the report notes are not guaranteed.",
+          "claim_type": "economic",
+          "date_observed": "2026-12-05",
+          "evidence_url": "https://bitrss.com/btq-technologies-deposits-millions-in-usdt-into-kaia-based-superearn-271543",
+          "source_title": "BTQ Technologies Deposits Millions in USDT Into Kaia-Based SuperEarn",
+          "source_url": "https://bitrss.com/btq-technologies-deposits-millions-in-usdt-into-kaia-based-superearn-271543",
+          "status": "open"
+        },
+        {
+          "claim_text": "On October 14, 2026 the Kaia DLT Foundation confirmed it will burn 4,905,146 KAIA of unpaid Contribution Reward rewards from the first two settlement rounds: 2,463,579 KAIA on chain on October 21, 2026 and 2,441,567 KAIA in November 2026, under a fixed monthly budget of 2.5 million KAIA where any undistributed amount is burned rather than retained, with burn amounts confirmed and executed at each epoch settlement and disclosed in monthly reports. From October 21, 2026, yen pegged JPYC deposited in Unifi wallets also counts as a recognized contribution asset at the same 1 to 10 staking ratio as USDT, with no retroactive application to earlier epochs.",
+          "claim_type": "economic",
+          "date_observed": "2026-12-05",
+          "evidence_url": "https://finance.biggo.com/news/ed7b6f7c-c499-461d-8c2e-771fe7cb6187",
+          "source_title": "Kaia to Burn 4.9 Million Unpaid KAIA Rewards; JPYC Eligible for Contribution Recognition Starting Oct. 21",
+          "source_url": "https://finance.biggo.com/news/ed7b6f7c-c499-461d-8c2e-771fe7cb6187",
+          "status": "open"
         }
       ],
       "provisional": true,
