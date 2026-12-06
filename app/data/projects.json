@@ -4849,6 +4849,55 @@
           "source_title": "Q3 2026 Quarterly Report: Volume and Fees | THORChain",
           "source_url": "https://blog.thorchain.org/thorchain-quarterly-report-q3-2026",
           "status": "open"
+        },
+        {
+          "claim_text": "THORChain version 3.22 was cut during the December 3, 2026 THORSday show, with activation expected around December 11, 2026 subject to a two thirds node vote. The release is mostly small patches and security fixes including churn fixes, is expected to resume churns and restart protocol owned liquidity deposits with about 504,000 RUNE accumulated during the pause, and adds a setting letting nodes step block times down from 6 seconds toward 2 seconds, one voted step at a time with reversion possible.",
+          "claim_type": "technical",
+          "date_observed": "2026-12-06",
+          "evidence_url": "https://blog.thorchain.org/thorchains-next-moves-v322-by-dec-11-an-aggregator-relaunch-and-a-post-quantum-push",
+          "source_title": "THORChain's Next Moves: v3.22 by Dec 11, an Aggregator Relaunch and a Post-Quantum Push",
+          "source_url": "https://blog.thorchain.org/thorchains-next-moves-v322-by-dec-11-an-aggregator-relaunch-and-a-post-quantum-push",
+          "status": "open"
+        }
+,
+        {
+          "claim_text": "The THORChain Swap aggregator, shut down the previous fall, is being relaunched within days of December 3, 2026. Every trade tries THORChain first, then Maya Protocol, then outside venues including NEAR Intents, LI.FI, Circle CCTP, Jupiter, 1inch, Uniswap, PancakeSwap, Stellar DEXes, Barter and Robinhood. THORChain and Maya routes carry no added fee, outside routes carry an affiliate fee, and a confirmation checkbox disclosing that outside routes are not supported by THORChain is to follow the launch by a couple of days.",
+          "claim_type": "technical",
+          "date_observed": "2026-12-06",
+          "evidence_url": "https://blog.thorchain.org/thorchains-next-moves-v322-by-dec-11-an-aggregator-relaunch-and-a-post-quantum-push",
+          "source_title": "THORChain's Next Moves: v3.22 by Dec 11, an Aggregator Relaunch and a Post-Quantum Push",
+          "source_url": "https://blog.thorchain.org/thorchains-next-moves-v322-by-dec-11-an-aggregator-relaunch-and-a-post-quantum-push",
+          "status": "open"
+        }
+,
+        {
+          "claim_text": "THORChain is starting a move toward quantum resistant cryptography driven by concern about advanced AI models rather than quantum computers, with draft pull requests already open in the 48 hours before December 3, 2026. Where the protocol uses RSA it should move from 2048 bit keys to 3072 or 4096 bits, FROST and DKLS are being studied as signing schemes with a smaller attack surface than GG20, a multisig across separate systems is under discussion, and the next 6 to 8 weeks are expected to focus on security over major features, with the vaults expected to be the hardest change.",
+          "claim_type": "technical",
+          "date_observed": "2026-12-06",
+          "evidence_url": "https://blog.thorchain.org/thorchains-next-moves-v322-by-dec-11-an-aggregator-relaunch-and-a-post-quantum-push",
+          "source_title": "THORChain's Next Moves: v3.22 by Dec 11, an Aggregator Relaunch and a Post-Quantum Push",
+          "source_url": "https://blog.thorchain.org/thorchains-next-moves-v322-by-dec-11-an-aggregator-relaunch-and-a-post-quantum-push",
+          "status": "open"
+        }
+,
+        {
+          "claim_text": "In November 2026 THORChain node votes raised the minimum slip fee on stablecoin pools from 2 to 10 basis points on November 11, paused new bonds on November 12 until version 3.22 fixes a bug, and passed ADR-030 on delegated node operator permissions on November 20. Base trading has been halted since November 16, 2026, and churns resumed on November 18 and 21 for the first time since October 11 before pausing again.",
+          "claim_type": "economic",
+          "date_observed": "2026-12-06",
+          "evidence_url": "https://blog.thorchain.org/state-of-the-network-november-2026",
+          "source_title": "State of the Network: November 2026",
+          "source_url": "https://blog.thorchain.org/state-of-the-network-november-2026",
+          "status": "open"
+        }
+,
+        {
+          "claim_text": "THORChain is targeting versions 3.23 or 3.24 to remove the churn requirement for adding most new chain clients, which would let more than 90 percent of new chains be added at any time because THORChain already supports the ECDSA and EdDSA signing schemes they use. Monero is the rare exception because it needs its own new private key, which can only be generated in a churn; version 3.21.1 completed all Monero work, with a small test pool of a few hundred dollars planned first and real liquidity held back until churns resume and the Binance hack news cycle passes.",
+          "claim_type": "technical",
+          "date_observed": "2026-12-06",
+          "evidence_url": "https://blog.thorchain.org/monero-is-ready-on-thorchain-bond-yield-and-swapkit-rev-share",
+          "source_title": "Monero Is Ready on THORChain, Bond Yield and SwapKit Rev-Share",
+          "source_url": "https://blog.thorchain.org/monero-is-ready-on-thorchain-bond-yield-and-swapkit-rev-share",
+          "status": "open"
         }
       ],
       "provisional": true,
