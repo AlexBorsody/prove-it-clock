@@ -6221,6 +6221,51 @@
           "status": "open",
           "evidence_url": "https://www.tradingview.com/news/coinmarketcal:eb8c178e2094b:0-origintrail-election-guardian-launches-across-the-americas-21-aug-2026/",
           "date_observed": "2026-11-16"
+        },
+        {
+          "claim_text": "OriginTrail introduced Graph Computer on November 23, 2026 as a developer preview execution layer inside the Decentralized Knowledge Graph. Approved programs written in TypeScript or S-expressions run in isolated WebAssembly sandboxes, the runtime enforces permissions on every action a program requests, and each run is recorded with what ran, under whose authority, and with what outcome. Programs are stored as versioned Knowledge Assets, approval applies to a specific version and permitted use, and changing rules or expanding access requires a new approval. The upcoming NeuroSymbolic AI Marketplace is to let domain experts, developers and service providers sell services built on this runtime, with no launch date given.",
+          "claim_type": "technical",
+          "source_url": "https://origintrail.io/blog/introducing-origintrail-graph-computer",
+          "source_title": "Introducing OriginTrail Graph Computer",
+          "status": "open",
+          "evidence_url": "https://origintrail.io/blog/introducing-origintrail-graph-computer",
+          "date_observed": "2026-12-07"
+        },
+        {
+          "claim_text": "DKG version 10.1.3 was released on November 27, 2026 by developer Branimir Rakic and listed for the mainnet dist-tag. The release notes describe it as a reliability update improving publishing, sharing, AI-agent chat continuity and node recovery. At the time of reporting the staking dashboard showed 17 active nodes across Base and Gnosis, about 74.72 million TRAC staked, 15 million TRAC in publisher conviction and 992 delegator positions.",
+          "claim_type": "technical",
+          "source_url": "https://thebitjournal.com/origintrail-price-prediction-2/",
+          "source_title": "OriginTrail price prediction: 2026-2030 outlook",
+          "status": "open",
+          "evidence_url": "https://thebitjournal.com/origintrail-price-prediction-2/",
+          "date_observed": "2026-12-07"
+        },
+        {
+          "claim_text": "In DKG V10, TRAC is needed only when knowledge is published to Verifiable Memory and for the staking that secures the network, while Working Memory and Shared Working Memory are free. V10 introduces Conviction: publishers can commit TRAC through Publisher Conviction Accounts for publishing discounts of up to 50 percent, and stakers lock TRAC in NFT-backed positions with reward multipliers of up to 6 times for longer lock tiers.",
+          "claim_type": "economic",
+          "source_url": "https://origintrail.io/",
+          "source_title": "OriginTrail: Powering the shift to human-centric AI",
+          "status": "open",
+          "evidence_url": "https://origintrail.io/",
+          "date_observed": "2026-12-07"
+        },
+        {
+          "claim_text": "OriginTrail's roadmap describes a Convergence stage after the Genesis stage and the transition to an AI-native V8, in which autonomous knowledge mining leads to an autonomous Decentralized Knowledge Graph. At that stage new knowledge is added with very limited human involvement, and AI agent services perform knowledge inferencing directly on the DKG to find blind spots in their knowledge, search for new knowledge and bring it into the DKG in accordance with knowledge signaling.",
+          "claim_type": "technical",
+          "source_url": "https://www.bittools.net/currencies/origintrail/",
+          "source_title": "OriginTrail (TRAC) Price, Chart & Market Data",
+          "status": "open",
+          "evidence_url": "https://www.bittools.net/currencies/origintrail/",
+          "date_observed": "2026-12-07"
+        },
+        {
+          "claim_text": "Trace Labs, the core developer of OriginTrail, joined the European Union funded DMaaST project to build a resilient and adaptive manufacturing ecosystem over a four year period. The project uses the OriginTrail Decentralized Knowledge Graph and Knowledge Assets to encapsulate product, process, facility and human expertise information for aerospace and electronics manufacturing, with a four layer Smart Manufacturing Platform covering real time cross organization data integration, a two level cognitive digital twin, multi objective distributed decision support, and scoreboards for circularity, sustainability and product traceability. Trace Labs leads the data working group.",
+          "claim_type": "milestone",
+          "source_url": "https://www.thetechoutlook.com/press-release/origintrail-decentralized-knowledge-graph-for-trusted-cross-organization-real-time-data-integration-in-eu-funded-dmaast/",
+          "source_title": "OriginTrail Decentralized Knowledge Graph for trusted cross-organization real-time data integration in EU-funded DMaaST",
+          "status": "open",
+          "evidence_url": "https://www.thetechoutlook.com/press-release/origintrail-decentralized-knowledge-graph-for-trusted-cross-organization-real-time-data-integration-in-eu-funded-dmaast/",
+          "date_observed": "2026-12-07"
         }
       ],
       "provisional": true,
