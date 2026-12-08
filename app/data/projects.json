@@ -4272,6 +4272,51 @@
           "status": "open",
           "evidence_url": "https://www.cryptensive.com/projects/reviews/ethena-usde/",
           "date_observed": "2026-11-17"
+        },
+        {
+          "claim_text": "Ethena Pay opened to users in the United States on December 7, 2026, reversing the exclusion in its September 2026 beta, which served almost 50 non-US markets while US access sat on the long-term roadmap pending regulatory and operational hurdles. US users hold USDe balances earning up to 6% APY by default and spend through a Visa card running on Avalanche with cash back of up to 5%. The Earn+ vault capacity was raised to $20 million from a previous $4.5 million limit, with stricter per-user caps by tier, and Pro and VIP tiers are unlocked through referrals or by locking ENA.",
+          "claim_type": "milestone",
+          "source_url": "https://cryptobriefing.com/ethenapay-expands-us-users-12-apy/",
+          "source_title": "EthenaPay expands to US users, offering up to 12% APY",
+          "status": "open",
+          "evidence_url": "https://cryptobriefing.com/ethenapay-expands-us-users-12-apy/",
+          "date_observed": "2026-12-08"
+        },
+        {
+          "claim_text": "Pendle and Ethena introduced fixed-term USDe lending markets in December 2026 designed to establish an onchain credit curve, letting investors lock in fixed returns across three, six, nine and twelve month maturities at rates ranging from 5.25% to 6%. The structure is intended to give Ethena predictable, fixed-term funding for its credit portfolio while giving lenders a way to price credit and duration risk against US Treasuries.",
+          "claim_type": "economic",
+          "source_url": "https://tree.news/news/the-block-pendle-and-ethena-have-introduced-fixed-term-usde-lending-markets-g6620w8ln2f1",
+          "source_title": "Pendle and Ethena have introduced fixed-term USDe lending markets designed to establish an onchain credit curve",
+          "status": "open",
+          "evidence_url": "https://tree.news/news/the-block-pendle-and-ethena-have-introduced-fixed-term-usde-lending-markets-g6620w8ln2f1",
+          "date_observed": "2026-12-08"
+        },
+        {
+          "claim_text": "In November 2026 USDe went live on Stellar, and its supply surpassed $300 million on Ink and $100 million on Avalanche. Ethena cut the sUSDe redemption cooldown from one day to zero days so users can unstake immediately, while the eight hour reward vesting period remained, and sUSDe rewards averaged above 5% during November. Ethena Pay card spending rose about 47% during a Black Friday campaign and the app introduced a referral system in the same period.",
+          "claim_type": "technical",
+          "source_url": "https://www.tokenpost.com/news/business/66961",
+          "source_title": "Ethena Expands USDe as Pay Card Spending Rises About 47%",
+          "status": "open",
+          "evidence_url": "https://www.tokenpost.com/news/business/66961",
+          "date_observed": "2026-12-08"
+        },
+        {
+          "claim_text": "BlackRock and Ethena Labs announced in June 2026 that BlackRock's Aladdin platform will add support for USDe, so the banks, insurers, pension funds and asset managers that manage risk through Aladdin can track and evaluate the synthetic dollar inside that system. Ethena founder Guy Young framed the move as adoption depending on infrastructure that lets traditional institutions use onchain products without abandoning the systems they already rely on, and ENA rose roughly 8% on the day the deal became public.",
+          "claim_type": "milestone",
+          "source_url": "https://coinmarketcap.com/academy/article/blackrock-aladdin-ethena-usde-buidl-liquidity-facility",
+          "source_title": "Ethena's Synthetic Dollar To Land on BlackRock's Risk Platform",
+          "status": "open",
+          "evidence_url": "https://coinmarketcap.com/academy/article/blackrock-aladdin-ethena-usde-buidl-liquidity-facility",
+          "date_observed": "2026-12-08"
+        },
+        {
+          "claim_text": "Janus Henderson, an asset manager overseeing roughly $480 billion, announced a strategic partnership with Ethena on June 9, 2026 spanning four parts: its blockchain venture ANTIK made a strategic investment in ENA, the firm plans treasury allocations into USDe and staked USDe, its tokenized AAA-rated CLO strategy (JAAA) is to be integrated into Ethena's reserve framework with Janus Henderson as distribution partner for its tokenized CLO funds, and the two firms will jointly explore regulated exchange-traded products linked to USDe and ENA with potential launches targeted for the second half of 2026.",
+          "claim_type": "milestone",
+          "source_url": "https://bitrss.com/janus-henderson-expands-digital-asset-strategy-with-ethena-investment-and-usde-partnership-219627",
+          "source_title": "Janus Henderson Expands Digital Asset Strategy With Ethena Investment and USDe Partnership",
+          "status": "open",
+          "evidence_url": "https://bitrss.com/janus-henderson-expands-digital-asset-strategy-with-ethena-investment-and-usde-partnership-219627",
+          "date_observed": "2026-12-08"
         }
       ],
       "provisional": true,
