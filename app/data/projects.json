@@ -5399,6 +5399,51 @@
           "status": "open",
           "evidence_url": "https://coinomedia.com/trust-wallet-address-labels/",
           "date_observed": "2026-11-18"
+        },
+        {
+          "claim_text": "On November 25, 2026 Trust Wallet launched Onchain Collectibles provided by Collector Crypt: mobile-app users buy gacha-style packs with USDC on Solana and each pack reveals one physical collectible held by Collector Crypt and represented by a Solana token in the user's wallet. The launch collections are Pokemon (five packs from 25 to 5,000 USDC), watches (250 and 500 USDC) and basketball (100 and 250 USDC); pack pages show price, rarity odds, maximum pull value and the full pool before purchase, and neither Trust Wallet nor the launch announcement described a TWT requirement.",
+          "claim_type": "milestone",
+          "source_url": "https://trustwallet.com/blog/product/collectibles-live-on-trust-wallet",
+          "source_title": "Introducing Onchain Collectibles on Trust Wallet",
+          "status": "open",
+          "evidence_url": "https://trustwallet.com/blog/product/collectibles-live-on-trust-wallet",
+          "date_observed": "2026-12-09"
+        },
+        {
+          "claim_text": "Every collectible pulled through Onchain Collectibles carries a 72-hour resell offer from the moment of purchase: a buyback paid in USDC at a set share of the card's value in Collector Crypt's marketplace, with sell-only and sell-and-buy-again options and a countdown shown per card; after the window the token can be kept or sent to any compatible Solana wallet. Trust Wallet paired the launch with the Gacha Grateful Gifting campaign running November 26 to December 10, 2026, a pool of more than $100,000 in free Pokemon packs, a 100-winner launch raffle of $25 packs, and spending milestones of $2,500 for a free $25 pack and $5,000 for a free $50 pack, capped at $100 per user.",
+          "claim_type": "economic",
+          "source_url": "https://trustwallet.com/blog/campaigns/free-pokemon-packs",
+          "source_title": "Gacha Grateful Gifting: Unwrap $100K+ in free Pokemon packs this holiday",
+          "status": "open",
+          "evidence_url": "https://trustwallet.com/blog/campaigns/free-pokemon-packs",
+          "date_observed": "2026-12-09"
+        },
+        {
+          "claim_text": "On November 25, 2026 Trust Wallet announced Top Traders for its Perps product: users can browse Hyperliquid trader leaderboards, follow individual traders and receive alerts when followed traders open positions. The announcement specified no new TWT requirement, fee, burn or other direct token utility for the feature.",
+          "claim_type": "technical",
+          "source_url": "https://thebitjournal.com/trust-wallet-price-prediction/",
+          "source_title": "Trust Wallet Price Prediction 2026: Candid Scenarios",
+          "status": "open",
+          "evidence_url": "https://thebitjournal.com/trust-wallet-price-prediction/",
+          "date_observed": "2026-12-09"
+        },
+        {
+          "claim_text": "By November 2026 the Trust Premium programme launched in November 2025 was live with tiered FlexGas gas discounts on BNB Smart Chain swaps when fees are paid in TWT: up to 50 percent for the top tier, 35 percent for the middle tier and 20 percent for the bottom tier, with tiers set by TWT balance. Trust Wallet also lets users pay network fees with USDT, USDC or TWT instead of holding native ETH or BNB; the discount is a cost Trust Wallet absorbs, and TWT carries no ownership stake, revenue share, buyback or burn under the published design.",
+          "claim_type": "economic",
+          "source_url": "https://www.ainvest.com/news/twt-trust-wallet-token-56-ytd-2025-utility-revamp-2611/",
+          "source_title": "TWT (Trust Wallet Token): down 56% YTD after its 2025 utility revamp",
+          "status": "open",
+          "evidence_url": "https://www.ainvest.com/news/twt-trust-wallet-token-56-ytd-2025-utility-revamp-2611/",
+          "date_observed": "2026-12-09"
+        },
+        {
+          "claim_text": "Trust Wallet shipped a late-2026 perps and wallet tooling cadence reported in December 2026: chart-based take-profit and stop-loss controls set by dragging levels on the chart (December 2026), Trade Log and Analysis on Perps mapping entries and exits with average entry and close, initial margin and holding time (November 2026), and a multi-chain address book saving one address for use across 46 EVM chains including Ethereum and BNB Chain (November 2026).",
+          "claim_type": "technical",
+          "source_url": "https://app.blockworks.com/compare/rabby-wallet-vs-trust-wallet-token",
+          "source_title": "Rabby Wallet vs Trust Wallet Token",
+          "status": "open",
+          "evidence_url": "https://app.blockworks.com/compare/rabby-wallet-vs-trust-wallet-token",
+          "date_observed": "2026-12-09"
         }
       ],
       "provisional": true,
