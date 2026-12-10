@@ -6189,6 +6189,51 @@
           "status": "open",
           "evidence_url": "https://help.1inch.com/en/articles/15799177-1inch-aqua-faq",
           "date_observed": "2026-11-19"
+        },
+        {
+          "claim_text": "On November 19, 2026 1inch launched Hyperliquid-powered perpetual futures in 1inch Wallet on Android and on 1inch.com, with iOS planned for a later release. Eligible users can trade crypto, stock, commodity and FX perps including HIP-3 markets, with TWAP orders, take-profit and stop-loss, and per-market leverage; the wallet defaults to isolated margin while the web app defaults to cross margin. Hyperliquid operates the markets and holds the collateral, 1inch provides only the interface, funding flow and on-device signing, and perps are unavailable in the US, UK, Ontario, Belgium and other restricted jurisdictions.",
+          "claim_type": "technical",
+          "date_observed": "2026-12-10",
+          "evidence_url": "https://1inch.com/blog/post/trade-perps-on-1inch",
+          "source_title": "Hyperliquid perpetual futures come to 1inch",
+          "source_url": "https://1inch.com/blog/post/trade-perps-on-1inch",
+          "status": "open"
+        },
+        {
+          "claim_text": "On November 18, 2026 1inch announced a SOC 2 Type II attestation covering four of the five Trust Services Criteria (Security, Availability, Confidentiality and Privacy), assessed over January 31 to July 31, 2026 and issued to Degensoft Ltd (DIFC), which builds the software and backend behind 1inch products. It builds on ISO/IEC 27001:2022 certification from October 2025, with a September 2026 surveillance audit completed with zero nonconformities and the certificate valid through 2028; the attestation does not cover smart contracts on public blockchains or third-party providers.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-10",
+          "evidence_url": "https://1inch.com/blog/post/how-soc-2-attestation-improves-security",
+          "source_title": "How SOC 2 attestation improves security for 1inch and its partners",
+          "source_url": "https://1inch.com/blog/post/how-soc-2-attestation-improves-security",
+          "status": "open"
+        },
+        {
+          "claim_text": "A DeFiLlama Research report commissioned by 1inch and summarized November 27, 2026 put Aqua at 720 LP wallets with active positions, about 14 million dollars in shared liquidity and about 161,000 dollars in gross swap fees as of October 29, 2026, with about 31,700 dollars allocated to the 1inch DAO. Open positions peaked at 5,516 on August 12 and stood at 4,940 on October 29; Robinhood Chain held about 93.2 percent of shared liquidity while Ethereum generated 70.6 million of about 73.5 million dollars in trailing 30-day volume, leaving post-incentive retention and fee sustainability as the open question.",
+          "claim_type": "economic",
+          "date_observed": "2026-12-10",
+          "evidence_url": "https://1inch.com/blog/post/defillama-1inch-aqua",
+          "source_title": "DeFiLlama: 1inch Aqua rethinks liquidity provision in DeFi",
+          "source_url": "https://1inch.com/blog/post/defillama-1inch-aqua",
+          "status": "open"
+        },
+        {
+          "claim_text": "On November 19, 2026 1inch said tokenized Anthropic stock from several third-party issuers is expected to be swappable through 1inch once Anthropic shares list, naming ANTon from Ondo Global Markets on Solana, ANTx from xStocks across seven networks, a Robinhood Stock Token on Robinhood Chain and ANTc from Coinbase on Base, each with its own legal structure and eligibility. Separately, the ANT perpetual futures market on Hyperliquid is accessible through the 1inch interface in eligible regions and tracks an anticipated price until listing; neither instrument gives IPO allocation or shareholder rights, and both are unavailable in the US and UK.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-10",
+          "evidence_url": "https://1inch.com/blog/post/tokenized-anthropic-stock",
+          "source_title": "Tokenized Anthropic stock (ANT): How to swap it on 1inch",
+          "source_url": "https://1inch.com/blog/post/tokenized-anthropic-stock",
+          "status": "open"
+        },
+        {
+          "claim_text": "A governance proposal posted to the 1inch forum on November 20, 2026 asked the DAO to choose between restoring previously reduced staking rewards while keeping early-exit penalties, or keeping rewards at the reduced level and scrapping early-exit penalties entirely, after resolver delegation farms were deprecated on November 11, 2026 while lock-ups and penalties remained. No final tally, reward rates, penalty amounts or implementation date were reported in the coverage as of November 23, 2026.",
+          "claim_type": "economic",
+          "date_observed": "2026-12-10",
+          "evidence_url": "http://cryptonews.net/news/defi/33798460/",
+          "source_title": "1inch DAO Debates Restoring Staking Rewards or Scrapping Early-Exit Penalties",
+          "source_url": "http://cryptonews.net/news/defi/33798460/",
+          "status": "open"
         }
       ],
       "provisional": true,
