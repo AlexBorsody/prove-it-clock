@@ -5900,6 +5900,55 @@
           "source_title": "Immutable Play & The Main Quest: 2026 Rewards Evolution, What's Staying, & Stacking Weekly Raffles",
           "source_url": "https://www.imxgamers.com/guides/immutable-play-gems-main-quest-guide",
           "status": "open"
+        },
+        {
+          "claim_text": "In its November 6, 2026 chain announcement Immutable reported almost 250 million transactions processed, more than 18 million wallets having used Immutable Chain, over 6 million Immutable Passport users, and hundreds of games live or in development. These are company-reported cumulative figures; they do not by themselves show how many wallets remain active or how much fee demand reaches IMX.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-11",
+          "evidence_url": "https://www.immutable.com/blog/new-foundations-for-immutable-chain",
+          "source_title": "New Foundations for Immutable Chain",
+          "source_url": "https://www.immutable.com/blog/new-foundations-for-immutable-chain",
+          "status": "open"
+        }
+,
+        {
+          "claim_text": "Immutable's product roadmap as summarized December 2026 lists undated Passport, Orderbook and Checkout upgrades: a Passport dashboard with on-ramping, bridging and swapping; verified NFT collections and ERC-1155 support in the orderbook; and Checkout game storefronts, fiat purchases and transfers between networks. No release dates were given and the roadmap is subject to change.",
+          "claim_type": "technical",
+          "date_observed": "2026-12-11",
+          "evidence_url": "https://coinmarketcap.com/cmc-ai/immutable-x/latest-updates/",
+          "source_title": "Latest Immutable News - (IMX) Future Outlook, Trends & Market Insights",
+          "source_url": "https://coinmarketcap.com/cmc-ai/immutable-x/latest-updates/",
+          "status": "open"
+        }
+,
+        {
+          "claim_text": "Immutable's tokenomics page as reported December 2, 2026 states that 20 percent of the protocol fee on every transaction must be paid in IMX, with that portion reserved for rewards to eligible ecosystem participants who stake IMX. The mechanism is not a fixed return; rewards and eligibility rules can change and depend on actual fee activity.",
+          "claim_type": "economic",
+          "date_observed": "2026-12-11",
+          "evidence_url": "https://thebitjournal.com/immutable-investment-risks/",
+          "source_title": "Immutable Investment: Key Risks and 2026 Outlook",
+          "source_url": "https://thebitjournal.com/immutable-investment-risks/",
+          "status": "open"
+        }
+,
+        {
+          "claim_text": "In June 2026 Immutable cut 29 roles from its game teams and moved most game operations to outside providers to focus on Immutable Audience, its growth platform for Steam games, first launched December 2025 with a pre-launch Steam version on August 21, 2026. Gods Unchained continues as a revenue product and Guild of Guardians moved to maintenance mode; the company lost 48 million dollars in 2024, does not expect to break even in 2026, and claims about 10 years of runway.",
+          "claim_type": "milestone",
+          "date_observed": "2026-12-11",
+          "evidence_url": "https://bsc.news/post/immutable-game-pipeline-future-of-gaming",
+          "source_title": "What Does Immutable’s Game Pipeline Tell Us About The Future Of Gaming?",
+          "source_url": "https://bsc.news/post/immutable-game-pipeline-future-of-gaming",
+          "status": "open"
+        }
+,
+        {
+          "claim_text": "Immutable reported working with more than 700 games and studios in November 2026. Co-founder Robbie Ferguson said in August 2026 that about 15 new studios a week had been added over the previous 90 days, and June 2026 reporting said 40 games were added in one month with roughly 500 more expected each year. For Ubisoft's Might and Magic: Fates, Immutable's own figures claim pre-registration-to-download conversion tripled to 10.2 percent using Audience, with owned-channel players converting at 2.8 times Steam store alerts on day one and 3.0 times by day 14.",
+          "claim_type": "economic",
+          "date_observed": "2026-12-11",
+          "evidence_url": "https://bsc.news/post/immutable-game-pipeline-future-of-gaming",
+          "source_title": "What Does Immutable’s Game Pipeline Tell Us About The Future Of Gaming?",
+          "source_url": "https://bsc.news/post/immutable-game-pipeline-future-of-gaming",
+          "status": "open"
         }
       ],
       "provisional": true,
